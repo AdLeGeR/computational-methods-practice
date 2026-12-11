@@ -2,7 +2,7 @@
 #include <cmath>
 #include "sweep.h"
 
-Spline buildSpline(double (*f)(double), double left, double right, int n, double M1, double M2) {
+Spline buildSpline(double (*f)(double), double left, double right, int n, double M1, double M2) {//Left, right - левая и правая граница, M1 и M2 - значения в этих границах
     Spline s;
     s.n = n;
     s.h = (right - left) / n;

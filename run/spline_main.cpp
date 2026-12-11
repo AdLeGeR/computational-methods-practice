@@ -32,7 +32,7 @@ int main() {
     std::cout << std::setprecision(8);
 
     int fn, bc = 2, n;
-    std::cout << "function: 0 - phi(x) (test a), 1 - e^(x-3) (b), 2 - e^(x-3) + cos(10x) (c): ";
+    std::cout << "function: 0 - phi(x) (test a), 1 - e^(x-3) (b): ";
     std::cin >> fn;
     if (fn != 0) {
         std::cout << "boundary: 1 - EGU S''(a) = S''(b) = 0, 2 - RGU S''(a) = F''(a), S''(b) = F''(b): ";
